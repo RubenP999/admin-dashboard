@@ -12,7 +12,7 @@ body {
     --pcolor: #4f4f4f;
     --bgcolor: #fff;
     --basecolor: #1992d4;
-    --accentcolor: #f3cd73;
+    --accentcolor: #007cae;
 }
 
 .pfp-frame {
@@ -63,10 +63,10 @@ header, .projects .grid .item, .announcements .grid, .trending .grid {
 }
 
 header {
-    padding: 1rem 3rem 1rem 3rem;
+    padding: 1rem 2rem 1rem 2rem;
     display: flex;
-    flex-direction: column;
-    gap: 20px;
+    flex-direction: column; 
+    gap: 10px;
 }
 
 .header-upper, .header-lower {
@@ -76,45 +76,45 @@ header {
 }
 
 .header-lower div div div{
-    font-size: 1.5rem;
+    font-size: 1.0rem;
 }
 
 .header-search {
     display: flex;
     align-items: center;
-    gap: 0.5rem;
-    width: 60%;
+    gap: 1rem;
+    width: 70%;
 }
 
 .header-search input {
     width: 100%;
     border: none;
-    border-radius: 10px;
-    height: 1.5rem;
+    border-radius: 1px;
+    height: 2.0rem;
     background-color: #e2e8f0;
 }
 
 .header-user {
     display: flex;
     align-items: center;
-    gap: 1rem;
+    gap: 1.5rem;
 }
 
 .greetings {
     display: flex;
     align-items: center;
-    gap: 15px;
+    gap: 10px;
     font-weight: bold;
 }
 
 button {
     border: none;
-    border-radius: 20px;
+    border-radius: 5px;
     background-color: var(--basecolor);
     color: var(--bgcolor);
     font-weight: bold;
-    width: 80px;
-    margin-left: 15px;
+    width: 100px;
+    margin-left: 5px;
     padding: 10px 0px;
 }
 
@@ -130,7 +130,7 @@ input {
 
 .logo {
     display: flex;
-    width: 3rem;
+    width: 2rem;
     gap: 0.5rem;
     justify-self: center;
 }
@@ -143,7 +143,7 @@ aside {
 nav {
     display: flex;
     flex-direction: column;
-    gap: 3rem;
+    gap: 2.5rem;
     filter: invert(100%);
 }
 
@@ -229,4 +229,14 @@ article {
     align-self: flex-end;
     display: flex;
     gap: 1rem;
+}
+
+
+
+nav div h1 {
+    font-size: 1.3rem;      
+    margin: 0;              
+    white-space: nowrap;    
+    overflow: hidden;       
+    text-overflow: ellipsis;
 }
